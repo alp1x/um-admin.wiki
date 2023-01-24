@@ -3,3 +3,4 @@
 
 * ### Discord Log Template
 **https://discord.new/VqQpYBZex69y**
+* ![](https://cdn.discordapp.com/attachments/1016069609897595011/1067574431079215175/Screenshot_2.png)
