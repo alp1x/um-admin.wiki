@@ -1,5 +1,5 @@
 ## ⚠️Setup
-* If you have any admin menu, backup or stop it `[stop qb-adminmenu]`
+* If you have any admin menu, backup or stop it `[stop qb-adminmenu]` ( **⚠️txAdmin is not included in this** )
 * Open config.js > ` UMAdmin.SteamWebAPI = ""`  paste webapikey from server.cfg here
 * `ensure` um-admin
 * command: `/admin`
