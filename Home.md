@@ -2,6 +2,7 @@
 * If you have any admin menu, backup or stop it `[stop qb-adminmenu]`
 * Open config.js > ` UMAdmin.SteamWebAPI = ""`  paste webapikey from server.cfg here
 * `ensure` um-admin
+* command: `/admin`
 
 ***
 ![](https://cdn.discordapp.com/attachments/1016069609897595011/1067914144763871293/dashboard.png)
