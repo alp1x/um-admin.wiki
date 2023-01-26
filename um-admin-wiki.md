@@ -54,7 +54,7 @@ All Weather, and time: morning,noon,evening, etc
 ***
 
 ![](https://cdn.discordapp.com/attachments/1016069609897595011/1067912647900668045/all-peds.png)
- ## 🥝 Peds
+ ## 🥝 Peds [pending]
 ### 🥝 Woman, Man Peds
 * Peds name, image, model
 ***
