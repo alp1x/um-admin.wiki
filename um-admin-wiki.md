@@ -77,6 +77,7 @@ All Weather, and time: morning,noon,evening, etc
 * Revive
 * Godmode
 * Superjump
+* Clothing
 * Blips
 * Names
 * Fast Speed
