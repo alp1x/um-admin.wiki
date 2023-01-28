@@ -35,12 +35,15 @@
 * Spectate
 * Goto 
 * Bring
+* Set Model
+* Give Money (bank or cash)
 * Into Vehicle
 * Open Inventory
 * Open Clothing Menu
 * Kick
 * Ban
 * Perms
+* Mute Player for [pma-voice]
 ***
 
 #### 🥝 Server
@@ -50,13 +53,22 @@ All Weather, and time: morning,noon,evening, etc
 ![](https://cdn.discordapp.com/attachments/1016069609897595011/1067913433653194903/vehicles.png)
  ## 🥝 Vehicles
  ### 🥝 Vehicle Category
+* Click and spawn
 * Vehicle name, image, model
 ***
 
 ![](https://cdn.discordapp.com/attachments/1016069609897595011/1067912647900668045/all-peds.png)
- ## 🥝 Peds [pending]
+ ## 🥝 Peds
 ### 🥝 Woman, Man Peds
+* Click and spawn
 * Peds name, image, model
+***
+
+![](https://cdn.discordapp.com/attachments/627254815252152331/1069014246433771531/allweapons.png)
+ ## 🥝 Weapons 
+### 🥝 All Weapons
+* Click and spawn
+* Weapon name, image, model
 ***
 
 ![](https://cdn.discordapp.com/attachments/1016069609897595011/1067919895502794772/minpage.png)
@@ -64,6 +76,7 @@ All Weather, and time: morning,noon,evening, etc
 * Noclip
 * Revive
 * Godmode
+* Superjump
 * Blips
 * Names
 * Fast Speed
@@ -72,6 +85,23 @@ All Weather, and time: morning,noon,evening, etc
 * Maxmod Vehicle
 * Buy Vehicle
 * Godmode Vehicle
+* Copy vector2, vector3, vector4, heading
+***
+
+![](https://cdn.discordapp.com/attachments/1016069609897595011/1069016122831147178/devs.png)
+* ## 🥝 Devs
+* Noclip
+* Vehicle Dev Mode
+* Show Coords
+* Dev Mode (godmode,infiniteammo,fastspeed)
+* Fix Vehicle
+* Maxmod Vehicle
+* Buy Vehicle
+* Godmode Vehicle
+* Set View Distance
+* Freeaim Mode
+* Display Vehicles, Peds, Objects
+* Copy Freeaim
 * Copy vector2, vector3, vector4, heading
 ***
 
