@@ -39,6 +39,7 @@
 * Give Money (bank or cash)
 * Into Vehicle
 * Open Inventory
+* GiveItem (soon)
 * Open Clothing Menu
 * Kick
 * Ban
